@@ -28,8 +28,8 @@ The list of available hotels are:
 |-------|--------------|-------------|
 | sandbox.habbo.com | `'sandbox'` | `HabboHotel.SANDBOX` |
 | habbo.com | `'com'` | `HabboHotel.COM` |
-| habbo.com.br | `'br'` | `HabboHotel.BR` |
-| habbo.com.tr | `'tr'` | `HabboHotel.TR` |
+| habbo.com.br | `'com.br'` | `HabboHotel.BR` |
+| habbo.com.tr | `'com.tr'` | `HabboHotel.TR` |
 | habbo.de | `'de'` | `HabboHotel.DE` |
 | habbo.es | `'es'` | `HabboHotel.ES` |
 | habbo.fi | `'fi'` | `HabboHotel.FI` |
