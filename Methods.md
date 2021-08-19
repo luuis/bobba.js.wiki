@@ -22,7 +22,7 @@ Retrieve an array of Photos from the public listing or from a specific Habbo
 | Name | Description | Values | Required | Default value |
 |------|-------------|--------|----------|---------------|
 | identifier | Habbo unique ID | `string` | ❌ | `''` |
-> Returns a [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Profile](https://github.com/luuis/bobba.js/wiki/Data-types#photo-object)[]> object of array.
+> Returns a [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Photo](https://github.com/luuis/bobba.js/wiki/Data-types#photo-object)[]> object of array.
 
 ## getGroup(identifier)
 Retrieve Group information
