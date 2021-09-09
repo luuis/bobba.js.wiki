@@ -3,7 +3,7 @@
 | Name | Type | Could be missing |
 |------|------|----------|
 | uniqueId | `string` | ❌ |
-| habboName | `string` | ❌ |
+| name | `string` | ❌ |
 | motto | `string` | ❌ |
 | memberSince | `number` | ✔ |
 | lastAccessTime | `number` | ✔ |
@@ -87,7 +87,7 @@
 ## Profile object
 | Name | Type | Could be missing |
 |------|------|----------|
-| habbo | `Habbo` | ❌ |
+| user | `Habbo` | ❌ |
 | friends | `Habbo[]` | ❌ |
 | groups | `Group[]` | ❌ |
 | rooms | `Room[]` | ❌ |
